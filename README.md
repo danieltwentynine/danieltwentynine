@@ -4,8 +4,8 @@
 
 <p align="center">
   <strong><i>
-    “If you don’t take risks, you can’t create a future.”<br>
-    — Monkey D. Luffy, One Piece
+    “Whatever happens, happens.”<br>
+    — Spike Spiegel, Cowboy Bebop
   </i></strong>
 </p>
 
