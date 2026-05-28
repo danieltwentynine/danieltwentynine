@@ -25,10 +25,6 @@
 
 <div align="center">
 
-  ![Daniel's GitHub stats](https://github-readme-stats.vercel.app/api?username=danieltwentynine&theme=tokyonight&show_icons=true)
+  [![Daniel's GitHub stats](https://github-readme-stats.vercel.app/api?username=danieltwentynine&theme=tokyonight&show_icons=true)] (https://github-readme-stats.vercel.app/api?username=danieltwentynine&show_icons=true))
 
-  <br><br>
-
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=danieltwentynine&layout=compact&langs_count=7&theme=tokyonight)
-  
 </div>
