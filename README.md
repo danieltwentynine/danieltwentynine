@@ -17,3 +17,4 @@
 - 📱 Talk with me about anything. Feel free to hit me up with awesome ideas! 🤯  
 - 📧 Email: **crimsonglade9@gmail.com**
 - 💼 LinkedIn: [Daniel M Cardoso](https://www.linkedin.com/in/dn13lmc/)
+- ⚔️ X (Twitter): [Proxy Agent] (https://x.com/pr0xyagent) 
