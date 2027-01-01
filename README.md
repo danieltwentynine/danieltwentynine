@@ -24,7 +24,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm ... from ....<br><br>- 🔭 I’m working as self-employed software engineer<br>- 📚 I'm currently learning computer vision with pytorch and tensorflow.<br>- ⚡ In my free time I like to read science-fiction, play games and watch anime.</p>
+<p data-importer="text" align="left">I'm Daniel (Proxy) from Florida<br><br>- 🔭 I’m working as self-employed software engineer<br>- 📚 I'm currently learning computer vision with pytorch and tensorflow.<br>- ⚡ In my free time I like to read science-fiction, play games and watch anime.</p>
 
 ###
 
